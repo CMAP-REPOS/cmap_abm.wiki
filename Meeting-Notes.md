@@ -1,5 +1,5 @@
 ## 02/26/21
-  - Discuss work-in-progress model update plan
+  - Discuss progress on model update plan
   - Discuss scheduling ActivitySim training
   - Discuss getting latest version of the ABM running at RSG
   - Discuss getting the HH survey data
