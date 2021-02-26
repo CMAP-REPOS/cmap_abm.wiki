@@ -48,4 +48,4 @@
   - Let's start on the EMME network modeling updates earlier rather than later
   - Craig talk with policy folks again
   - I'll work on a model update plan
-
+  - We'll schedule a bi-weekly meeting
