@@ -1,0 +1,51 @@
+## 02/26/21
+  - Discuss work-in-progress model update plan
+  - Discuss scheduling ActivitySim training
+  - Discuss getting latest version of the ABM running at RSG
+  - Discuss getting the HH survey data
+
+## 02/12/21
+  - Project kickoff meeting
+  - Key model needs / requirements
+    - Equity and inclusive growth (often defined using Census GIS SES data)
+    - Transit subsidies by operator, TOD, users (income)
+    - Road user charges by income
+    - Use ABM for large policies
+  - SEMCOG Asim model recently built
+    - Started with TAZ level model and now switching to 30 minutes, 3 zones, adding telecommute, TNCs    
+  - Income class assignments good for policy analysis
+    - Both highway and transit
+    - Could do VOT classes instead and back into (post-process) income shares
+  - Likely keep 8 time periods for highway and transit
+  - TAPs
+    - Drop all the station coding stuff except station type (pole, shelter, station, etc...)
+    - Dropping TAPs means a smaller EMME license
+    - But TAPs good for transit modeling so maybe keep?
+    - Could try the DaySim 2 zone approach (MAZs and TAZs only) with some improvements to better model walk access time
+    - TAPs important for transit project analysis
+    - Could maybe simulate transit walk times like before?
+  - 5500 taps, 3600 tazs
+  - Keep MAZs and active transportation / allstreets
+  - Accessibilities and nearby MAZ impedances
+    - Re-implement custom CMAP code to asim calculator
+    - Re-implement custom CAMP code to python - WFRC micromobility python code or PSRC pandanas or EMME 
+    - Check on EMME enhanced network model cost for this feature
+  - Asim setup
+    - Start with asim example and switch out land use, syn pop, and modes
+    - Then go through each submodel and build a comparison table
+  - Toll assignments
+    - Not enough toll users in assignment results
+    - Drop toll/non-toll in mode choice and switch to VOT classes
+    - We switched to SOLA assignment as well
+    - Path based assignment is good for select link analysis
+  - Macros
+    - Update to Python as it makes sense but not a high priority
+  - Set up an Asim training, 2 to 4 hours 
+  - Make sure move to new zone system is in the update
+  - CMAP already using populationsim
+  - We will use the Asim SPA Python survey processing code and RSG survey visualizer
+  - We can look into Replica and IL statewide model external flows, district flows later during validation
+  - Let's start on the EMME network modeling updates earlier rather than later
+  - Craig talk with policy folks again
+  - I'll work on a model update plan
+
