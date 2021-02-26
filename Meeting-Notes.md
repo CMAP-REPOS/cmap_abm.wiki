@@ -2,7 +2,7 @@
   - Discuss progress on model update plan
   - Discuss scheduling ActivitySim training
   - Discuss getting latest version of the ABM running at RSG
-  - Discuss getting the HH survey data
+  - Discuss getting the HH survey data and new zone system data
 
 ## 02/12/21
   - Project kickoff meeting
