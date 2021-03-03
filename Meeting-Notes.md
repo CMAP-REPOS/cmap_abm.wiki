@@ -1,5 +1,5 @@
 ## 02/26/21
-  - Discuss progress on [model update plan](https://resourcesystemsgroupinc-my.sharepoint.com/:w:/g/personal/ben_stabler_rsginc_com1/EXKsRaFYjiJMlL5unnwl9fcBfvXWeOWRvZyTMQapFRvHNQ?e=hZbwf0)
+  - Discuss progress on [model update plan](https://resourcesystemsgroupinc-my.sharepoint.com/:w:/g/personal/ben_stabler_rsginc_com1/EXKsRaFYjiJMlL5unnwl9fcBR2IrNNOx_IBtUtwdrMr3nw?email=Ben.Stabler%40rsginc.com&e=YwCJ14)
   - Discuss scheduling ActivitySim training
   - Discuss getting latest version of the ABM running at RSG
   - Discuss getting the HH survey data and new zone system data
