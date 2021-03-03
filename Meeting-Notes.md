@@ -1,8 +1,20 @@
 ## 02/26/21
-  - Discuss progress on [model update plan](https://resourcesystemsgroupinc-my.sharepoint.com/:w:/g/personal/ben_stabler_rsginc_com1/EXKsRaFYjiJMlL5unnwl9fcBR2IrNNOx_IBtUtwdrMr3nw?email=Ben.Stabler%40rsginc.com&e=YwCJ14)
-  - Discuss scheduling ActivitySim training
-  - Discuss getting latest version of the ABM running at RSG
-  - Discuss getting the HH survey data and new zone system data
+  - We'll use this GitHub site for managing and running the project
+  - Model inputs
+    - Craig send latest version of the ABM to RSG, as well as the HH survey, and new zone system
+    - Will need to sign NDA
+    - CMAP to update inputs to use new zone system - land use, syn pop, networks
+  - Discussed work-in-progress [model update plan](https://resourcesystemsgroupinc-my.sharepoint.com/:w:/g/personal/ben_stabler_rsginc_com1/EXKsRaFYjiJMlL5unnwl9fcBR2IrNNOx_IBtUtwdrMr3nw?email=Ben.Stabler%40rsginc.com&e=YwCJ14) (restricted access)
+     - I'm putting the revisions into the doc, but here are some key points:
+     - keep TAPs and time periods
+     - Assign highway user classes by VOT bins but also create VOT+income bin matrices for post-processing
+     - Assign transit user classes by income categories
+     - Should we swap out the existing macro-based highway and transit procedures with SANDAG's new EMME modeller toolboxes?
+     - Should we do multiple transit path sets or just one (all modes) like before?  Can we test various transit path building options to select the best approach?
+     - We plan to keep the transit capacity, crowding, and reliability approach, but maybe try new the EMME stuff (like MTC)
+     - How should we phase the model transition?  Asim setup first, network improvements, etc?
+     - Need to talk through the accessibilities approach next week
+  - Let's talk again next week so we can keep the project moving along
 
 ## 02/12/21
   - Project kickoff meeting
