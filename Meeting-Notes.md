@@ -1,6 +1,6 @@
 ## 03/05/21
   - Discuss [model update plan](https://resourcesystemsgroupinc-my.sharepoint.com/:w:/g/personal/ben_stabler_rsginc_com1/EXKsRaFYjiJMlL5unnwl9fcBR2IrNNOx_IBtUtwdrMr3nw?email=Ben.Stabler%40rsginc.com&e=YwCJ14) (restricted access)
-  - Discuss CMAP getting new zone system data together
+  - Discuss getting new zone system data together
   - Discuss getting the model running at RSG
   - Discuss getting started on the survey processing
   - Discuss getting started on highway and network procedures upgraded
