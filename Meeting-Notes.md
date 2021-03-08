@@ -1,9 +1,14 @@
 ## 03/05/21
-  - Discuss [model update plan](https://resourcesystemsgroupinc-my.sharepoint.com/:w:/g/personal/ben_stabler_rsginc_com1/EXKsRaFYjiJMlL5unnwl9fcBR2IrNNOx_IBtUtwdrMr3nw?email=Ben.Stabler%40rsginc.com&e=YwCJ14) (restricted access)
-  - Discuss getting new zone system data together
-  - Discuss getting the model running at RSG
-  - Discuss getting started on the survey processing
-  - Discuss getting started on highway and network procedures upgraded
+  - @CMAP working on getting new zone system data together
+  - @CMAP is going to grant us access to their server for running the model
+  - Discussed [model update plan](https://resourcesystemsgroupinc-my.sharepoint.com/:w:/g/personal/ben_stabler_rsginc_com1/EXKsRaFYjiJMlL5unnwl9fcBR2IrNNOx_IBtUtwdrMr3nw?email=Ben.Stabler%40rsginc.com&e=YwCJ14) (restricted access)
+  - Will TNC to transit be in the model?  Yes it can, although it can get complicated and so we'll need to sort out the design once we get the initial system up and running
+  - Plan looks good so we can get started
+  - @Ben to finalize plan
+  - @Leah to get started on the survey data processing
+  - @Craig to share the updated survey files with some additional data cleaning
+  - @Andrew to get started on the EMME network modeling update procedures
+  - @Binny to provide support
 
 ## 02/26/21
   - We'll use this GitHub site for managing and running the project
