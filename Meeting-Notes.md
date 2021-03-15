@@ -1,3 +1,20 @@
+## 03/12/21
+  - Leah started on the survey processing
+    - Will join the surveys and use the ipf weights
+    - Starting with the MWCOG ActivitySim Python SPA scripts
+    - Plan to get the data in order and setup the survey visualizer for the team to review
+  - Andrew just starting on the network modeling updates
+  - I need to work on finalizing the plan
+  - Craig shared model setup on CMAP server
+    - Leah to download and run on our server
+  - Craig shared a ranking of policy needs for motorist fee projects:
+    - VMT charge based on income
+    - Vehicle type charge (gas versus EV) - maybe a probability lookup table based on household and trip characteristics and based on the travel survey
+    - Cordon pricing (charge for operating within area) - would be good to get more details so we can figure out how to code scenarios in the model
+    - Carbon tax
+    - Cordon pricing (charge to enter)
+    - Time-of-day charge
+
 ## 03/05/21
   - @CMAP working on getting new zone system data together
   - @CMAP is going to grant us access to their server for running the model
