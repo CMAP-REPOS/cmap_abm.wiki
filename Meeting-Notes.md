@@ -15,6 +15,7 @@
     - The mode and purpose summaries by trip and tours seem reasonable. The transit mode share is ~6%. Leah will check on Loop trips/tours. TNC trip share is ~0.7% 
     - The trip mode X tour mode summary may include combinations not allowed in the model (e.g., SOV trip on Transit tours). The mode combinations that are not allowed will be reallocated when creating mode choice targets for calibration. The mode choice targets will also incorporate transit information from the on-board survey. Craig will share the OBS if not shared already
     - The person type distribution looks reasonable. Leah will update SPA to include preschoolers. Part-time worker share seems a bit high. Leah will try a 30-hour per week threshold to code part-time status and compare it against the 35-hour threshold
+    - Will stand up the ABM Visualizer next and perform QA/QC on HTS processing
   - CMAP Update
     - Posed PopulationSim setup to GitHub
     - Preparing input files for setup with the new zone system
