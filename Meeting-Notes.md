@@ -3,7 +3,7 @@
     - Andrew and Leah downloaded the existing CMAP model on RSG's server 
     - Andrew configured and started a run 
     - Will check the outputs next week
-    - Binny/Leah to check on the run when Andrew is out
+
   - Network Skimming Procedures
     - Andrew just getting started on updating network skimming procedures
   - HTS Processing 
