@@ -17,7 +17,7 @@
     - The person type distribution looks reasonable. Leah will update SPA to include preschoolers. Part-time worker share seems a bit high. Leah will try a 30-hour per week threshold to code part-time status and compare it against the 35-hour threshold
     - Will stand up the ABM Visualizer next and perform QA/QC on HTS processing
   - CMAP Update
-    - Posed PopulationSim setup to GitHub
+    - Posted PopulationSim setup to GitHub
     - Preparing input files for setup with the new zone system
       - Done with synthetic population
       - subzone and landuse file in progress
