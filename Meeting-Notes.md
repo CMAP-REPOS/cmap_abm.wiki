@@ -8,7 +8,7 @@
     - Andrew just getting started on updating network skimming procedures
   - HTS Processing 
     - Leah ran the CMAP HTS through the SPA (survey processing application) tool
-    - Leah described the SPA algorithm, person type coding logic, and mode and purpose crosswalks
+    - Leah/Binny described the SPA algorithm, person type coding logic, and mode and purpose crosswalks
     - Initial summaries show a weighted person tour rate of 1.28 persons per tour and a household trip rate of 8 trips per household
       - The tour and trip rates are slightly on the lower side. Typically a person tour rate of 1.35 and a household trip rate of 9-10 is expected. This could be due to the underestimation of stops. The survey also doesn't report trips for all preschoolers. Craig noted that some respondents reported 'not traveling' on the survey day which may not be true.
       - The survey respondents had the option to use GPS-app, or complete the survey online or via phone. The survey mode variable is not available
