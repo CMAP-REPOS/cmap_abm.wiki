@@ -1,3 +1,28 @@
+## 03/26/21
+  - CMAP Model on RSG Server
+    - Andrew and Leah downloaded the existing CMAP model on RSG's server 
+    - Andrew configured and started a run 
+    - Will check the outputs next week
+    - Binny/Leah to check on the run when Andrew is out
+  - Network Skimming Procedures
+    - Andrew just getting started on updating network skimming procedures
+  - HTS Processing 
+    - Leah ran the CMAP HTS through the SPA (survey processing application) tool
+    - Leah described the SPA algorithm, person type coding logic, and mode and purpose crosswalks
+    - Initial summaries show a weighted person tour rate of 1.28 persons per tour and a household trip rate of 8 trips per household
+      - The tour and trip rates are slightly on the lower side. Typically a person tour rate of 1.35 and a household trip rate of 9-10 is expected. This could be due to the underestimation of stops. The survey also doesn't report trips for all preschoolers. Craig noted that some respondents reported 'not traveling' on the survey day which may not be true.
+      - The survey respondents had the option to use GPS-app, or complete the survey online or via phone. The survey mode variable is not available
+    - The mode and purpose summaries by trip and tours seem reasonable. The transit mode share is ~6%. Leah will check on Loop trips/tours. TNC trip share is ~0.7% 
+    - The trip mode X tour mode summary may include combinations not allowed in the model (e.g., SOV trip on Transit tours). The mode combinations that are not allowed will be reallocated when creating mode choice targets for calibration. The mode choice targets will also incorporate transit information from the on-board survey. Craig will share the OBS if not shared already
+    - The person type distribution looks reasonable. Leah will update SPA to include preschoolers. Part-time worker share seems a bit high. Leah will try a 30-hour per week threshold to code part-time status and compare it against the 35-hour threshold
+  - CMAP Update
+    - Posed PopulationSim setup to GitHub
+    - Preparing input files for setup with the new zone system
+      - Done with synthetic population
+      - subzone and landuse file in progress
+      - Will get started on Emmebank after next week
+
+
 ## 03/12/21
   - Leah started on the survey processing
     - Will join the surveys and use the ipf weights
