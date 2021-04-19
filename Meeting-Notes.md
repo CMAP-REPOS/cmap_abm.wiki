@@ -1,3 +1,29 @@
+## 04/09/21
+  - Survey visualizer now up and running, including for both surveys
+  - Tour rate is low
+    - too many full time workers staying home 
+    - Needed to do a more convenience / targeted sample in the end to get enough sample
+    - Let's calculate gps underreporting correction factor
+    - Mark can work on this with Leah, but will need to be added to the contract
+    - Only 60% of workers going to work, should be more like 70 to 80%
+    - Results for students too low as well
+  - Other survey processing revisions
+    - Check intrazonal skim distances since something funny around 2 miles
+    - Spot check some zones
+    - Survey does not have some counties so update the worker expansion weights
+    - Joint tours are low
+    - Need to update results for the 8 time periods
+    - Will get transit boarding numbers from the OBS for comparison
+    - Will be good to compare demographics from the survey as well - zero worker HHs, HHs by size, age, etc.
+  - Are in the process of calibrating the TBM with this data so there may be some boosting knowledge that we can reuse
+    - Should be done within the next few months and will share results with this project team as well
+  - Mark estimate trip generation model as a function of income, age, etc and then apply to identify trip underreporting bias
+  - Next up, process on-board survey to calculate updated mode choice targets
+  - Not much progress on the migration to new the EMME procedures since Andrew was on vacation
+  - Asim training after next asim release
+    - I'll create a doodle poll for scheduling
+    - 2 hour training, then homework, then another 2 hour training
+
 ## 03/26/21
   - CMAP Model on RSG Server
     - Andrew and Leah downloaded the existing CMAP model on RSG's server 
