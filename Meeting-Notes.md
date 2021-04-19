@@ -19,7 +19,7 @@
     - Should be done within the next few months and will share results with this project team as well
   - Mark estimate trip generation model as a function of income, age, etc and then apply to identify trip underreporting bias
   - Next up, process on-board survey to calculate updated mode choice targets
-  - Not much progress on the migration to new the EMME procedures since Andrew was on vacation
+  - Not much progress on the migration to the new EMME procedures since Andrew was on vacation
   - Asim training after next asim release
     - I'll create a doodle poll for scheduling
     - 2 hour training, then homework, then another 2 hour training
