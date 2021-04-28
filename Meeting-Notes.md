@@ -3,7 +3,7 @@
     - ran into a Java 7 versus Java 8 bug with unstable hashes in the existing model that wasn't in Java 7, but model now running at RSG
     - Working on the SANDAG highway and transit assignment/skimming toolbox migrations
   - ActivitySim training
-    - trainings scheduled for Friday 10 to 12
+    - trainings scheduled for Fridays 10 to 12
     - I'll send invites
   - Survey processing
     - Updated visualizer with correct time periods and two Lake counties
