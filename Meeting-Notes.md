@@ -21,7 +21,7 @@
     - What if we gave low income a 50% pass discount?  What's the impact on revenue?
     - RSG in the process of developing transit pass subsidy and transit pass ownership models for ActivitySim
     - Can be applied by market segment for different types of people/passes/operators/etc
-    - Fare revenue estimation tends to be more of a network modeling question, like boarding
+    - Fare revenue estimation tends to be more of a network modeling question, like boardings
     - But with the person transit pass models, equity analysis becomes easier
 
 ## 04/09/21
