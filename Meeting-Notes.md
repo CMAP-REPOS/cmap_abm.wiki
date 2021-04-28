@@ -1,5 +1,28 @@
 ## 04/23/21
-  - xxx
+  - Model setup
+    - ran into a Java 7 versus Java 8 bug with unstable hashes in the existing model that wasn't in Java 7, but model now running at RSG
+    - Working on the SANDAG highway and transit assignment/skimming toolbox migrations
+  - ActivitySim training
+    - trainings scheduled for Friday 10 to 12
+    - I'll send invites
+  - Survey processing
+    - Updated visualizer with correct time periods and two Lake counties
+    - Replaced 3mi intrazonal distances with area based calculation
+    - Drafted travel underreporting plan based on previous RSG work
+    - About 1/3 of respondents used smartphones so that will be our base for the estimating accurate trip rates
+    - Apply estimated underreporting model to factor up or down survey record weights 
+    - Do both day pattern corrections and nhb corrections
+    - Deliver updated survey weights; should have for next meeting
+    - May need to iterate a bit to get the kids trip gen rates right
+    - start on OBS data processing after that
+  - CMAP working on updated ABM setup with new zone system
+    - We'll get a zone shapefile from the online data hub
+  - Transit fare modeling
+    - What if we gave low income a 50% pass discount?  What's the impact on revenue?
+    - RSG in the process of developing transit pass subsidy and transit pass ownership models for ActivitySim
+    - Can be applied by market segment for different types of people/passes/operators/etc
+    - Fare revenue estimation tends to be more of a network modeling question, like boarding
+    - But with the person transit pass models, equity analysis becomes easier
 
 ## 04/09/21
   - Survey visualizer now up and running, including for both surveys
