@@ -1,3 +1,28 @@
+## 05/07/21
+  - Part one of ActivitySim training completed this morning
+    - I'll share the slides 
+    - CMAP staff to work on Getting Started guide and Getting Started notebook
+    - Next training will be Q&A based on experience
+  - Survey processing
+    - We're making progress on the trip underreporting corrections
+    - If no travel reported and retrieval by online then weights will be increased for trip makers and decreased for non-trip makers
+    - No trips pattern for online goes down 50%, that's substantial
+    - @Craig to look for NIRPC sampling plan to share with Leah
+    - Will divide weights by average weight so t-stats easier to understand
+    - Need to redo all the weighting as opposed to just additively weight so don't mess up other dimensions of the data
+    - Visualizer not updated yet, but coming soon
+    - Maybe add mode self selection correction factor too
+  - For trip model
+    - Using the syn pop and enumerating trip generation by sampling a trip generation rate for 624 potential markets
+    - Plan to use updated weighted averages for trip generation moving forward
+  - Skimming
+    - Have the SANDAG highway skimming toolbox working with CMAP networks, but only the basic skims - distance, time
+    - @Craig to share network data dictionary if available
+  - Updated zone system
+    - @Nick working on it
+    - ActivitySim MAZ data requirements very similar to previous model
+    - Will send over updated model setup for us to run/use
+
 ## 04/23/21
   - Model setup
     - ran into a Java 7 versus Java 8 bug with unstable hashes in the existing model that wasn't in Java 7, but model now running at RSG
