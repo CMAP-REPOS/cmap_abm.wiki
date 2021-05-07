@@ -9,11 +9,11 @@
     - No trips pattern for online goes down 50%, that's substantial
     - @Craig to look for NIRPC sampling plan to share with Leah
     - Will divide weights by average weight so t-stats easier to understand
-    - Need to redo all the weighting as opposed to just additively weight so don't mess up other dimensions of the data
+    - Need to redo all the weighting as opposed to just additively weighting so we don't mess up other dimensions of the data
     - Visualizer not updated yet, but coming soon
     - Maybe add mode self selection correction factor too
   - For trip model
-    - Using the syn pop and enumerating trip generation by sampling a trip generation rate for 624 potential markets
+    - Using the syn pop and enumerating trip generation by sampling a trip generation rate for 624 potential groupings from the survey
     - Plan to use updated weighted averages for trip generation moving forward
   - Skimming
     - Have the SANDAG highway skimming toolbox working with CMAP networks, but only the basic skims - distance, time
