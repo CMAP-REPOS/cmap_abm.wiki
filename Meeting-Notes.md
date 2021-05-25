@@ -1,3 +1,26 @@
+## 05/21/21
+  - Part two of ActivitySim training completed this morning
+    - Would be good for CMAP to run ActivitySim on the server
+  - Skimming
+    - SANDAG EMME procedures now working in draft form with CMAP networks
+    - Procedures are called from a Python script like the previous CMAP ABM setup
+    - Reviewed some goodness-of-fit comparisons of the skims, assignment results
+    - Need to work on VOT bin assignments and continue with the QA/QC work
+    - A toll transponder model is unlikely to be added to ActivitySim soon since the technology is evolving
+    - We can assume an EMME bank will be a scenario input so we can pull out just the create networks components of the macro that we need
+  - Re-weighting
+    - Re-weighting is helping, but not as much as desired since the distribution was already pretty extreme
+    - Adding in kids under 5 helped
+    - Also used the newer PUMS data for the re-weighting
+    - Number of trips, stops, VMT all went up in new visualizer
+    - Day patterns didn't move much though so Leah and Mark to discuss and fine tune if possible
+    - Maybe add a tour factor
+    - Can share populationsim-based weighting setup with CMAP
+    - Need to wrap up re-weighting soon and move on to OBS mode shares analysis
+  - CMAP todos
+    - @Nick working on updated zone system model inputs
+    - @Craig send network documentation as well
+
 ## 05/07/21
   - Part one of ActivitySim training completed this morning
     - I'll share the slides 
