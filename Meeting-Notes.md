@@ -1,3 +1,32 @@
+## 06/04/21
+  - CMAP model run on server
+    - Asim example running on server
+    - Will try with more processors and with MKL_THREADS setting
+  - Updated zone system model setup
+    - CMAP plans to share Monday/Tuesday and Andrew to setup and run at RSG
+  - Survey processing
+    - Updated visualizer shared
+    - Day pattern shares looking a lot better
+    - Reviewed other summaries and they look pretty good as well
+    - VMT per HH increased 25%, which could be high, can we check against the model results?
+    - Talked through the OBS data processing summaries
+    - Metra survey had lots of missing data
+    - Craig share 2016 Metra survey if helpful
+    - Transfer rates by operator look ok
+    - Metra has a lot of PNR
+    - Now working on the improved tour mode shares using the scaling factors from the HH survey
+    - Will update the visualizer for the improved tour and trip mode shares
+    - Plan to wrap up next week
+  - ActivitySim setup
+    - Leah to then start setting up the activitysim setup with the syn pop, land use, and draft highway skims
+    - Likely use the example_sandag 3 zone system setup
+    - Leah out June 28 to July 14
+  - Skims
+    - See Andrew's slides, highway skim results looking pretty good
+    - Need to check link congested times by facility type, especially expressways.  Free flow times look ok.
+    - Nagendra still working on the transit skims
+    - Hope to get drafted next week and then Andrew can do summaries/QA/QC/fixes
+
 ## 05/21/21
   - Part two of ActivitySim training completed this morning
     - Would be good for CMAP to run ActivitySim on the server
