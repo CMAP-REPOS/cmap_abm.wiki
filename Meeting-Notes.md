@@ -1,3 +1,39 @@
+## 06/18/21
+  - Highway skims
+    - Good enough for asim setup now
+    - Scripting is being cleaned up and soon committed
+  - Transit skims
+    - Regenerate plots without NA paths to better see differences
+    - Skims are tap to tap
+    - Fares need work
+    - Compare boardings by line
+    - Compare transfer rate
+    - Could use new MTC/Metro journey level fares code INRO wrote
+      - or CMAP's similar code from the extended transit assignment python code they added
+      - Requires operator fares and operator to operator transfer matrix
+      - SF fares environment much more like Chicago than San Diego 
+      - Let's consider once we get the basic skimming up and running with asim
+    - CMAP could also use the Metro/MTC scripts to code TAPs which are EMME/Python instead of SAS/ArcGIS
+    - Andrew finishing this
+  - HH survey / onboard survey
+    - Updated mode targets with OBS and scaled with daily ridership
+    - Walk transit went down a lot, walk went up
+    - Maybe transportation advocate self selection bias and oversampling at rail stations?
+    - Pace not included in OBS so need to add to weighting and rescale
+    - Also create access/egress mode summaries from the OBS
+    - Also cleaned up tour/trip mode combinations to match model design (i.e. exclude unlikely/funny combinations)
+    - Not explicitly modeling bike transit, but could, but has pros and cons
+    - Leah finish data processing, update visualizer, post scripts to repo next week
+    - Craig make sure Leah and Andrew have invites
+  - Setting up ActivitySim example
+    - Will start with SEMCOG, which is a 1 zone system
+    - Will pull in the SANDAG cross border travel model asim Network LOS 3 zone system and transit virtual path builder (TVPB) setup
+    - Will merge these two to get the CMAP starting point
+    - Will modify to work with CMAP syn pop, land use/zones, and draft TAZ and TAP skims
+    - Ben and Leah working on this now
+    - Leah on vacation for a few weeks starting at the end of next week
+    - Send email update before July 2 cancelled meeting 
+
 ## 06/04/21
   - CMAP model run on server
     - Asim example running on server
