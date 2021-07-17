@@ -1,3 +1,31 @@
+## 07/16/21
+  - Asim setup
+    - Andrew working on it
+    - Has all the inputs converted and is working on getting 500 HHs running
+    - Keeping track of issues/hacks as we go
+    - Starting from SANDAG's in-development 3 zone system setup
+    - Work is on the activitysim branch 
+  - New zone system
+    - Some inconsistent projection issues across inputs that Nic will work on
+    - CMAP share updated allstreets network
+    - CMAP share updated work INDCEN file
+  - Maz to maz / tap skimming
+    - I have the script working and using [pandana](https://github.com/UDST/pandana)
+    - Its very fast since using contraction hierarchies and multi-threading
+    - I'm working on making it faster and finishing it for check-in
+    - CMAP to share NAVTEQ network documentation 
+  - Leah processed the PACE data for the survey targets
+    - Transit tour mode share went up a bit
+    - She'll update the visualizer and share again
+    - CMAP says the memo looks good
+    - Next, get scripts working to process Asim outputs for the ABM visualizer
+  - Project phases
+    - 1 - get something up and running
+    - 2 - refine/fix issues
+    - 3 - calibrate/estimate/finalize
+    - We're in phase 1 with the plan to switch to phase 2 later this summer once asim is running start to finish (with the list of issues/hacks still)
+    - Craig bring policy folks back to meeting to discuss flexibility; probably mid August
+
 ## 06/18/21
   - Highway skims
     - Good enough for asim setup now
