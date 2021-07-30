@@ -1,3 +1,30 @@
+## 07/30/21
+  - Asim setup
+    - TVPB setup and working
+    - Accessibility model setup and working
+    - Ran into some memory issues but fixed them...basically needed to include the tapLines file to trim the MAZ to TAP pairs
+    - Will add issue to ActivitySim to make this required (or at least warn about it)
+    - Now working through rest of submodels for little translation issues
+    - Some submodels running
+    - Andrew out next week but plans to work on this the following week
+    - Plan to run 100% sample with all skims on our 512GB machine or an Azure box with more RAM to inform CMAP's machine purchase
+    - Will run with no chunking to see how much RAM we could ultimately use (in the base year)
+    - There will be a new asim release in a couple weeks with improved chunking/memory that we'll want to use as well
+  - Ct-ramp run with new inputs
+    - We ran it with a small sample of HHs
+    - We need to keep working on getting the full sample run through since this helps identify issues in the data
+    - We'll switch to this data with the new asim setup
+  - Updated summaries
+    - Leah shared updated visualizer with final PACE boarding weighted targets
+    - Will commit scripts and update readme
+    - Will process asim outputs and add to the visualizer
+    - Will check with Binny about a 3 zone system model outputs processing script, maybe for SANDAG or ODOT
+  - Project schedule
+    - Wrap up phase 1, this phase, end of August
+    - Switch to Phase 2, revisions/fixes, for rest of year
+    - Next year, calibration/estimation, etc
+    - Invite policy folks to September 10 meeting
+
 ## 07/16/21
   - Asim setup
     - Andrew working on it
