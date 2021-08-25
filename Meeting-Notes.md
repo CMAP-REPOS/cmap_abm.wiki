@@ -1,3 +1,21 @@
+## 08/25/21
+  - Visualizer now working with survey and activitysim model outputs for a 1000 HH sample
+    - @Leah to make sure everything committed to the repo, including directions, for @CMAP to test
+    - @Andrew will test as well before Leah heads out
+    - Can we set a default drop down value @Binny/@Leah
+  - Model setup
+    - @Andrew add in work from home model
+    - @Andrew working on updating the maz-maz and maz-tap script so at least one entry is available for each MAZ
+    - Ran into issues with too few MAZ TAP pairs so no transit logsum and too many so ran out of memory
+    - Working on fixing input data (and possibly ActivitySim) in order to get a 100% full sample run
+    - We don't want ActivitySim to make bad choices...i.e. super low probability silly choices...so a max walk cap is still needed
+    - Let's make sure school bus is a mode as well
+  - Next steps
+    - Get 100% full run working and update visualizer
+    - Start working on issues/fixes to setup
+    - Pause for model design/next steps discussion
+    - Discuss policy needs with planners on 9/10 meeting
+
 ## 07/30/21
   - Asim setup
     - TVPB setup and working
