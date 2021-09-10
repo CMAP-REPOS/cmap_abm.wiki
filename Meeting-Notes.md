@@ -1,3 +1,29 @@
+## 09/10/21
+  - Discuss modeling needs with planning and policy staff
+    - Will update model with latest travel survey results
+    - And add TNC modes and work from home model (and telecommute frequency model)
+    - Needs
+      - Better model regionwide reduced fare scenarios
+      - Need to output trip fare on trip records (like Oregon DOT also asked for)
+      - Specify fare differences by income, income and HH size, and access/egress/transfer mode (especially new mobility modes)
+      - Maybe we generalize the 3 to 5 transit assignment classes for general use?
+      - How can we model a universal fare card across operators and fare groups?
+      - Need highway VOT/income segmentation for pricing studies
+      - Will be able to segment travel patterns for work from home versus not
+      - Add Metra lot parking cost to MAZ-TAP input data and MAP-TAP expression file
+      - Soon add race/ethnicity analysis; CMAP is working on adding it to the syn pop
+  - Model setup
+    - 100% full scale run now working
+    - Needed to make some improvements to ActivitySim to support path building when not all path component data is available
+    - Also improved the MAZ to TAP input data creation script
+    - And trimming walk MAZ to TAP to 1 mi and drive MAZ to TAP to 5 mi
+    - Cannot run on 512gb chunkless but runs by training 100,000 HHs and then running all HHs in production mode
+    - Andrew updating mode choice - dropped toll/non-toll nest and added more transit access modes
+    - Needs to add school bus
+    - And then add three sets of transit skims by income
+    - CMAP ok with running 50% samples and new servers will have 768gb RAM
+    - I'll try a 50% run with 1 mi walk and 5mi drive max chunkless and see if it runs through
+
 ## 08/25/21
   - Visualizer now working with survey and activitysim model outputs for a 1000 HH sample
     - @Leah to make sure everything committed to the repo, including directions, for @CMAP to test
