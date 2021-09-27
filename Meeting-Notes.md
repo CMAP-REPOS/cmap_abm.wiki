@@ -1,3 +1,20 @@
+## 09/24/21
+  - Working through issues in model, fixing, and then re-running and comparing to the survey with the visualizer
+  - Mostly fixed time period distributions, but still investigating
+  - Issues identified with the visualizer comparisons:
+    - Preschool person types making mandatory tours?
+    - No trips after 4pm?
+    - Bike and taxi mode way too high and SOV low
+      - Maybe intrazonal distances are 0 which doesn't mean NA but 0 impedance (i.e. travel at lightspeed)
+      - Check expressions and input files, especially MAZ to MAZ files
+    - No school bus trips
+  - Other todos
+    - Need to clean up output matrices for assignment
+    - Add parking cost at taps to maz tap file and expression
+    - Go from 2 sets of transit skims to 3 for income classes
+    - Get the overall integrated model setup working - DOS, EMME, Asim
+  - Do all this and then run a 25% sample and re-share the visualizer next time
+
 ## 09/10/21
   - Discuss modeling needs with planning and policy staff
     - Will update model with latest travel survey results
