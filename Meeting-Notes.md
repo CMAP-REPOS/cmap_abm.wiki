@@ -1,3 +1,24 @@
+## 10/06/21
+  - Continuing working on fixing issues
+  - Fixing time periods issues inherited from MTC setup
+  - Transit park and ride lot costs in there now
+  - Working on three income classes for TVPB in activitysim; EMME setup will come later
+  - Bike and walk mode issues fixed and testing now
+  - Writing trip matrices updated
+  - CDAP for preschool updated; will share updated visualizer
+  - Still to do
+    - DOS / EMME model runner setup
+    - School bus trips being produced?
+    - Trip mode issues - no KNR trips on KNR tours; review exclusions in expression files
+    - Make sure consistent with survey processing
+  - Testing with 100k HHs; will update visualizer with 25% sample
+  - Nic working on updated streets file
+  - Transit assignment path building weights will need to be adjusted so we have three versions, one for each income bin
+    - @Nagendra to update this
+    - @Craig share VOTs to use from CS model update
+    - @Andrew update Asim so three sets of skims coming in and three trip tables going out
+  - Next call October 22nd
+
 ## 09/24/21
   - Working through issues in model, fixing, and then re-running and comparing to the survey with the visualizer
   - Mostly fixed time period distributions, but still investigating
