@@ -17,6 +17,7 @@
     - @Nagendra to update this
     - @Craig share VOTs to use from CS model update
     - @Andrew update Asim so three sets of skims coming in and three trip tables going out
+  - Post project, CMAP may want a more comprehensive two full day in-person type training
   - Next call October 22nd
 
 ## 09/24/21
