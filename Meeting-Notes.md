@@ -1,3 +1,12 @@
+## 10/22/21
+  - Reviewed updated visualizer
+  - TODs looking better but still an issue with work tour TOD
+  - Now tracing work scheduling model for clues
+  - Setup transit skims by income class
+  - Walk transit mode shares too high, need to trace
+  - Will share updated visualizer once issues fixed
+  - Need to work on DOS setup, integrate EMME Python, use new skims from Nagendra
+
 ## 10/06/21
   - Continuing working on fixing issues
   - Fixing time periods issues inherited from MTC setup
